@@ -74,9 +74,8 @@ export OPENAI_API_KEY="<your OpenAI API key>"
 
 ```
 console: http://localhost:3000
-dashboard: http://localhost:8050
-chat: http://localhost:8083
-What to try:
+chat agent: http://localhost:8083
+Prompts to try:
   - Which service categories appear in my contracts and what security controls do they require?
   - Break down the monthly pricing and payment terms listed across my contract documents.
   - Describe the automatic renewal clauses and termination conditions in my agreements.
